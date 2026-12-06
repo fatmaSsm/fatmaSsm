@@ -42,13 +42,13 @@
   <tr>
     <td>
       <img 
-        src="https://github-readme-stats-eight-theta.vercel.app/api?username=fatmaSsm&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=86400"
+        src="https://github-stats-extended.vercel.app/api?username=fatmaSsm&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=86400"
         height="170"
       />
     </td>
     <td>
       <img 
-        src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=fatmaSsm&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&cache_seconds=1800"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=fatmaSsm&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&cache_seconds=86400"
         height="170"
       />
     </td>
